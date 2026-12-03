@@ -1,3 +1,6 @@
+"""Provides request-scoped asynchronous database sessions.
+Provides request-scoped asynchronous database sessions.
+"""
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 
 from app.core.config import settings
@@ -9,5 +12,6 @@ SessionLocal = async_sessionmaker(engine, expire_on_commit=False, class_=AsyncSe
 
 
 async def get_session():
+    """Yield an asynchronous database session."""
     async with SessionLocal() as session:
         yield session
