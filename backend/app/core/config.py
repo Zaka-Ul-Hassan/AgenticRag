@@ -25,6 +25,8 @@ class Settings(BaseSettings):
     CLUSTER_ENDPOINT: str = ""
     QDRANT_API_KEY: str = ""
     COLLECTION_NAME: str = ""
+    OPENROUTER_API_KEY: str = ""
+    OPENROUTER_RERANK_MODEL: str = "nvidia/nemotron-3.5-rerank-8b:free"
 
     OPENAI_API_KEY: str = ""
     ANTHROPIC_API_KEY: str = ""
