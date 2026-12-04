@@ -7,6 +7,10 @@ class LLMProviderError(Exception):
     """Raised when a configured model provider cannot complete a request."""
 
 
+class QdrantConfigurationError(Exception):
+    """Raised when required Qdrant connection or collection settings are missing."""
+
+
 class DocumentExtractionError(Exception):
     """Raised when an uploaded document cannot be safely extracted."""
 

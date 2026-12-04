@@ -21,6 +21,10 @@ class Settings(BaseSettings):
     LLM_MODEL: str
     EMBEDDING_PROVIDER: str = "openai"
     VECTOR_STORE: str = "pgvector"
+    SPARSE_EMBEDDING_MODEL: str = "Qdrant/bm25"
+    CLUSTER_ENDPOINT: str = ""
+    QDRANT_API_KEY: str = ""
+    COLLECTION_NAME: str = ""
 
     OPENAI_API_KEY: str = ""
     ANTHROPIC_API_KEY: str = ""
